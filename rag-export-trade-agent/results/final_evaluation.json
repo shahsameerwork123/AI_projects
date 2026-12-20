@@ -1,0 +1,1096 @@
+[
+  {
+    "id": "Q01",
+    "type": "document_list",
+    "answerable": true,
+    "question": "What documents are required to obtain an IEC?",
+    "answer": "The documents required to obtain an Importer-Exporter Code (IEC) are (Para 2.08(c) of Handbook of Procedures 2023, page 5):\n\n- Cancelled cheque bearing entity’s pre-printed name or Bank certificate in prescribed format\n- Address proof of the applicant entity as detailed in the application\n\nThese scanned copies need to be uploaded during the online application process at https://dgft.gov.in unless specifically exempted by the system.",
+    "sources": [
+      {
+        "source": "HBP_2023_Ch2_General_Provisions.pdf",
+        "doc_title": "Handbook of Procedures 2023",
+        "part": "Chapter 2",
+        "page": 5
+      },
+      {
+        "source": "FTP_2023_Ch2_General_Provisions.pdf",
+        "doc_title": "Foreign Trade Policy 2023",
+        "part": "Chapter 2",
+        "page": 5
+      },
+      {
+        "source": "FTP_2023_Ch2_General_Provisions.pdf",
+        "doc_title": "Foreign Trade Policy 2023",
+        "part": "Chapter 2",
+        "page": 5
+      }
+    ],
+    "final_query": "What documents are required to obtain an IEC?",
+    "search_final": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    "search_first": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    "answer_final": {
+      "grounding_pct": 100.0,
+      "fp_pct": 0.0,
+      "relevance": 1,
+      "rouge_1": 0.5757575757575757,
+      "rouge_2": 0.3384615384615384,
+      "rouge_l": 0.4393939393939394
+    },
+    "answer_first": {
+      "grounding_pct": 100.0,
+      "fp_pct": 0.0,
+      "relevance": 1,
+      "rouge_1": 0.5757575757575757,
+      "rouge_2": 0.3384615384615384,
+      "rouge_l": 0.4393939393939394
+    },
+    "relevance_reason": "The answer directly lists the documents required to obtain an IEC as specified in the provided context from the Handbook of Procedures 2023, addressing the question precisely.",
+    "unsupported_claims": [],
+    "search_attempts": 1,
+    "answer_attempts": 1,
+    "passed_checks": true,
+    "refused": false,
+    "outcome": "answered",
+    "correct_behaviour": true,
+    "seconds": 8.3,
+    "trace": [
+      "[retrieve #1] query: \"What documents are required to obtain an IEC?\" -> HBP_2023_Ch2_General_Provisions p5, FTP_2023_Ch2_General_Provisions p5, FTP_2023_Ch2_General_Provisions p5",
+      "[search_eval] precision=1.00 | recall=1.00 | mrr=1.00 | ndcg=1.00 (thresholds: precision>=0.33, mrr>=0.5) -> PASS",
+      "[generate #1] normal prompt",
+      "[answer_eval] grounding_pct=100.00 | fp_pct=0.00 | relevance=1 | rouge_1=0.58 | rouge_2=0.34 | rouge_l=0.44 (thresholds: grounding>=80, fp<=10, relevance>=1) -> PASS",
+      "   judge: The answer directly lists the documents required to obtain an IEC as specified in the provided context from the Handbook of Procedures 2023, addressing the question precisely.",
+      "[finalize] PASSED | search attempts=1, answer attempts=1"
+    ]
+  },
+  {
+    "id": "Q02",
+    "type": "procedure",
+    "answerable": true,
+    "question": "How often must an IEC be updated and what happens if it is not updated?",
+    "answer": "An IEC holder has to ensure that details in its IEC are updated electronically every year, during the April-June period. In cases where there are no changes in IEC details, the same also needs to be confirmed online. If the IEC is not updated within the prescribed period, it shall be de-activated. An IEC so de-activated may be activated on its successful updation, but this would be without prejudice to any other action taken for violation of any other provisions of the FTP (Para 2.07 of Foreign Trade Policy 2023, page 5).",
+    "sources": [
+      {
+        "source": "FTP_2023_Ch2_General_Provisions.pdf",
+        "doc_title": "Foreign Trade Policy 2023",
+        "part": "Chapter 2",
+        "page": 5
+      },
+      {
+        "source": "HBP_2023_Ch2_General_Provisions.pdf",
+        "doc_title": "Handbook of Procedures 2023",
+        "part": "Chapter 2",
+        "page": 6
+      },
+      {
+        "source": "HBP_2023_Ch2_General_Provisions.pdf",
+        "doc_title": "Handbook of Procedures 2023",
+        "part": "Chapter 2",
+        "page": 5
+      }
+    ],
+    "final_query": "How often must an IEC be updated and what happens if it is not updated?",
+    "search_final": {
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    "search_first": {
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    "answer_final": {
+      "grounding_pct": 80.0,
+      "fp_pct": 20.0,
+      "relevance": 1,
+      "rouge_1": 0.6052631578947368,
+      "rouge_2": 0.36,
+      "rouge_l": 0.4473684210526316
+    },
+    "answer_first": {
+      "grounding_pct": 83.33333333333333,
+      "fp_pct": 16.666666666666668,
+      "relevance": 1,
+      "rouge_1": 0.5974025974025974,
+      "rouge_2": 0.39473684210526316,
+      "rouge_l": 0.4415584415584415
+    },
+    "relevance_reason": "The answer directly addresses the question by specifying the update frequency (annually during April-June) and the consequence of not updating (de-activation of IEC), as stated in the provided context.",
+    "unsupported_claims": [
+      "This information is from Para 2.07 of Foreign Trade Policy 2023, page 5."
+    ],
+    "search_attempts": 1,
+    "answer_attempts": 2,
+    "passed_checks": false,
+    "refused": false,
+    "outcome": "answered, failed checks",
+    "correct_behaviour": true,
+    "seconds": 14.3,
+    "trace": [
+      "[retrieve #1] query: \"How often must an IEC be updated and what happens if it is not updated?\" -> FTP_2023_Ch2_General_Provisions p5, HBP_2023_Ch2_General_Provisions p6, HBP_2023_Ch2_General_Provisions p5",
+      "[search_eval] precision=0.33 | recall=1.00 | mrr=1.00 | ndcg=1.00 (thresholds: precision>=0.33, mrr>=0.5) -> PASS",
+      "[generate #1] normal prompt",
+      "[answer_eval] grounding_pct=83.33 | fp_pct=16.67 | relevance=1 | rouge_1=0.60 | rouge_2=0.39 | rouge_l=0.44 (thresholds: grounding>=80, fp<=10, relevance>=1) -> FAIL",
+      "   judge: The answer directly addresses the question by specifying the update frequency (annually during April-June) and the consequence of not updating (de-activation and possible re-activation upon update), citing the relevant document and paragraph.",
+      "   unsupported claim: This is stated in Para 2.07 of FTP 2023, page 5.",
+      "[answer retry] 1/1: regenerating with strict source-only prompt",
+      "[generate #2] strict prompt",
+      "[answer_eval] grounding_pct=80.00 | fp_pct=20.00 | relevance=1 | rouge_1=0.61 | rouge_2=0.36 | rouge_l=0.45 (thresholds: grounding>=80, fp<=10, relevance>=1) -> FAIL",
+      "   judge: The answer directly addresses the question by specifying the update frequency (annually during April-June) and the consequence of not updating (de-activation of IEC), as stated in the provided context.",
+      "   unsupported claim: This information is from Para 2.07 of Foreign Trade Policy 2023, page 5.",
+      "[finalize] RETURNED WITH WARNING (failed checks after retries) | search attempts=1, answer attempts=2"
+    ]
+  },
+  {
+    "id": "Q03",
+    "type": "scheme_condition",
+    "answerable": true,
+    "question": "What is the export obligation under the EPCG scheme and in how many years must it be fulfilled?",
+    "answer": "Under the EPCG scheme, the export obligation (EO) is equivalent to 6 times the duties, taxes, and cess saved on capital goods imported or procured. This export obligation must be fulfilled within 6 years reckoned from the date of issue of the Authorisation (Para 5.04(b) of FTP 2023, page 3).",
+    "sources": [
+      {
+        "source": "FTP_2023_Ch5_EPCG.pdf",
+        "doc_title": "Foreign Trade Policy 2023",
+        "part": "Chapter 5",
+        "page": 3
+      },
+      {
+        "source": "FTP_2023_Ch5_EPCG.pdf",
+        "doc_title": "Foreign Trade Policy 2023",
+        "part": "Chapter 5",
+        "page": 3
+      },
+      {
+        "source": "HBP_2023_Ch5_EPCG_Procedure.pdf",
+        "doc_title": "Handbook of Procedures 2023",
+        "part": "Chapter 5",
+        "page": 1
+      }
+    ],
+    "final_query": "What is the export obligation under the EPCG scheme and in how many years must it be fulfilled?",
+    "search_final": {
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    "search_first": {
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    "answer_final": {
+      "grounding_pct": 100.0,
+      "fp_pct": 0.0,
+      "relevance": 1,
+      "rouge_1": 0.743362831858407,
+      "rouge_2": 0.5405405405405405,
+      "rouge_l": 0.6017699115044247
+    },
+    "answer_first": {
+      "grounding_pct": 66.66666666666667,
+      "fp_pct": 33.333333333333336,
+      "relevance": 1,
+      "rouge_1": 0.7499999999999999,
+      "rouge_2": 0.5818181818181818,
+      "rouge_l": 0.625
+    },
+    "relevance_reason": "The answer directly states the export obligation under the EPCG scheme and the time period to fulfill it, matching the information in the provided context from FTP 2023, page 3.",
+    "unsupported_claims": [],
+    "search_attempts": 1,
+    "answer_attempts": 2,
+    "passed_checks": true,
+    "refused": false,
+    "outcome": "answered",
+    "correct_behaviour": true,
+    "seconds": 10.4,
+    "trace": [
+      "[retrieve #1] query: \"What is the export obligation under the EPCG scheme and in how many years must it be fulfilled?\" -> FTP_2023_Ch5_EPCG p3, FTP_2023_Ch5_EPCG p3, HBP_2023_Ch5_EPCG_Procedure p1",
+      "[search_eval] precision=0.67 | recall=1.00 | mrr=1.00 | ndcg=1.00 (thresholds: precision>=0.33, mrr>=0.5) -> PASS",
+      "[generate #1] normal prompt",
+      "[answer_eval] grounding_pct=66.67 | fp_pct=33.33 | relevance=1 | rouge_1=0.75 | rouge_2=0.58 | rouge_l=0.62 (thresholds: grounding>=80, fp<=10, relevance>=1) -> FAIL",
+      "   judge: The answer directly states the export obligation under the EPCG scheme and the time period to fulfill it, matching the information in the provided context.",
+      "   unsupported claim: This is stated in Para 5.04(b) of FTP 2023, page 3.",
+      "[answer retry] 1/1: regenerating with strict source-only prompt",
+      "[generate #2] strict prompt",
+      "[answer_eval] grounding_pct=100.00 | fp_pct=0.00 | relevance=1 | rouge_1=0.74 | rouge_2=0.54 | rouge_l=0.60 (thresholds: grounding>=80, fp<=10, relevance>=1) -> PASS",
+      "   judge: The answer directly states the export obligation under the EPCG scheme and the time period to fulfill it, matching the information in the provided context from FTP 2023, page 3.",
+      "[finalize] PASSED | search attempts=1, answer attempts=2"
+    ]
+  },
+  {
+    "id": "Q04",
+    "type": "scheme_condition",
+    "answerable": true,
+    "question": "What does the EPCG scheme allow an exporter to import?",
+    "answer": "The EPCG Scheme allows import of capital goods (except those specified in the negative list in Appendix 5 F) for pre-production, production, and post-production at zero customs duty. Capital goods imported under EPCG Authorisation for physical exports are also exempt from IGST and Compensation Cess leviable thereon under the Customs Tariff Act, 1975. Alternatively, the Authorisation holder may procure Capital Goods from indigenous sources as per paragraph 5.07 of FTP 2023 (Para 5.01(a) of Foreign Trade Policy 2023, page 3).",
+    "sources": [
+      {
+        "source": "HBP_2023_Ch5_EPCG_Procedure.pdf",
+        "doc_title": "Handbook of Procedures 2023",
+        "part": "Chapter 5",
+        "page": 1
+      },
+      {
+        "source": "FTP_2023_Ch5_EPCG.pdf",
+        "doc_title": "Foreign Trade Policy 2023",
+        "part": "Chapter 5",
+        "page": 3
+      },
+      {
+        "source": "FTP_2023_Ch5_EPCG.pdf",
+        "doc_title": "Foreign Trade Policy 2023",
+        "part": "Chapter 5",
+        "page": 4
+      }
+    ],
+    "final_query": "What does the EPCG scheme allow an exporter to import?",
+    "search_final": {
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "mrr": 0.5,
+      "ndcg": 0.6309297535714575
+    },
+    "search_first": {
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "mrr": 0.5,
+      "ndcg": 0.6309297535714575
+    },
+    "answer_final": {
+      "grounding_pct": 100.0,
+      "fp_pct": 0.0,
+      "relevance": 1,
+      "rouge_1": 0.7972972972972974,
+      "rouge_2": 0.6438356164383562,
+      "rouge_l": 0.6486486486486486
+    },
+    "answer_first": {
+      "grounding_pct": 100.0,
+      "fp_pct": 0.0,
+      "relevance": 1,
+      "rouge_1": 0.7972972972972974,
+      "rouge_2": 0.6438356164383562,
+      "rouge_l": 0.6486486486486486
+    },
+    "relevance_reason": "The answer directly addresses the question by specifying that the EPCG scheme allows import of capital goods for pre-production, production, and post-production, including details on duty exemptions and alternative procurement from indigenous sources, as stated in the provided context.",
+    "unsupported_claims": [],
+    "search_attempts": 1,
+    "answer_attempts": 1,
+    "passed_checks": true,
+    "refused": false,
+    "outcome": "answered",
+    "correct_behaviour": true,
+    "seconds": 7.2,
+    "trace": [
+      "[retrieve #1] query: \"What does the EPCG scheme allow an exporter to import?\" -> HBP_2023_Ch5_EPCG_Procedure p1, FTP_2023_Ch5_EPCG p3, FTP_2023_Ch5_EPCG p4",
+      "[search_eval] precision=0.33 | recall=1.00 | mrr=0.50 | ndcg=0.63 (thresholds: precision>=0.33, mrr>=0.5) -> PASS",
+      "[generate #1] normal prompt",
+      "[answer_eval] grounding_pct=100.00 | fp_pct=0.00 | relevance=1 | rouge_1=0.80 | rouge_2=0.64 | rouge_l=0.65 (thresholds: grounding>=80, fp<=10, relevance>=1) -> PASS",
+      "   judge: The answer directly addresses the question by specifying that the EPCG scheme allows import of capital goods for pre-production, production, and post-production, including details on duty exemptions and alternative procurement from indigenous sources, as stated in the provided context.",
+      "[finalize] PASSED | search attempts=1, answer attempts=1"
+    ]
+  },
+  {
+    "id": "Q05",
+    "type": "scheme_condition",
+    "answerable": true,
+    "question": "What is the validity period for import under an Advance Authorisation?",
+    "answer": "The validity period for import under an Advance Authorisation is 12 months from the date of issue of the Authorisation (Para 4.39(a) of Handbook of Procedures 2023, Chapter 4, page 21).",
+    "sources": [
+      {
+        "source": "HBP_2023_Ch4_Duty_Exemption_Procedure.pdf",
+        "doc_title": "Handbook of Procedures 2023",
+        "part": "Chapter 4",
+        "page": 21
+      },
+      {
+        "source": "HBP_2023_Ch2_General_Provisions.pdf",
+        "doc_title": "Handbook of Procedures 2023",
+        "part": "Chapter 2",
+        "page": 7
+      },
+      {
+        "source": "HBP_2023_Ch4_Duty_Exemption_Procedure.pdf",
+        "doc_title": "Handbook of Procedures 2023",
+        "part": "Chapter 4",
+        "page": 54
+      }
+    ],
+    "final_query": "What is the validity period for import under an Advance Authorisation?",
+    "search_final": {
+      "precision": 0.3333333333333333,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    "search_first": {
+      "precision": 0.3333333333333333,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    "answer_final": {
+      "grounding_pct": 100.0,
+      "fp_pct": 0.0,
+      "relevance": 1,
+      "rouge_1": 0.6818181818181818,
+      "rouge_2": 0.6046511627906976,
+      "rouge_l": 0.47727272727272735
+    },
+    "answer_first": {
+      "grounding_pct": 100.0,
+      "fp_pct": 0.0,
+      "relevance": 1,
+      "rouge_1": 0.6818181818181818,
+      "rouge_2": 0.6046511627906976,
+      "rouge_l": 0.47727272727272735
+    },
+    "relevance_reason": "The answer directly states the validity period for import under an Advance Authorisation as 12 months from the date of issue, citing the exact paragraph and document, which matches the information in the provided context.",
+    "unsupported_claims": [],
+    "search_attempts": 1,
+    "answer_attempts": 1,
+    "passed_checks": true,
+    "refused": false,
+    "outcome": "answered",
+    "correct_behaviour": true,
+    "seconds": 5.7,
+    "trace": [
+      "[retrieve #1] query: \"What is the validity period for import under an Advance Authorisation?\" -> HBP_2023_Ch4_Duty_Exemption_Procedure p21, HBP_2023_Ch2_General_Provisions p7, HBP_2023_Ch4_Duty_Exemption_Procedure p54",
+      "[search_eval] precision=0.33 | recall=0.50 | mrr=1.00 | ndcg=1.00 (thresholds: precision>=0.33, mrr>=0.5) -> PASS",
+      "[generate #1] normal prompt",
+      "[answer_eval] grounding_pct=100.00 | fp_pct=0.00 | relevance=1 | rouge_1=0.68 | rouge_2=0.60 | rouge_l=0.48 (thresholds: grounding>=80, fp<=10, relevance>=1) -> PASS",
+      "   judge: The answer directly states the validity period for import under an Advance Authorisation as 12 months from the date of issue, citing the exact paragraph and document, which matches the information in the provided context.",
+      "[finalize] PASSED | search attempts=1, answer attempts=1"
+    ]
+  },
+  {
+    "id": "Q06",
+    "type": "scheme_condition",
+    "answerable": true,
+    "question": "What is the export obligation period under an Advance Authorisation?",
+    "answer": "The export obligation period under an Advance Authorisation is as follows:\n\n(a) Generally, the period for fulfilment of export obligation is 18 months from the date of issue of the Authorisation. The export obligation period commences from the date of issue of the Authorisation, unless otherwise specified.\n\n(b) For supplies to projects in India under Chapter 7 of FTP or projects abroad, the export obligation period shall be co-terminus with the contracted duration of the project execution or 18 months, whichever is more.\n\n(c) For items falling in the categories of defence, military store, aerospace, and nuclear energy, the export obligation period shall be 24 months from the date of issue of the Authorisation.\n\n(Reference: Para (a), (b), (c) on Page 21 of Handbook of Procedures 2023, Chapter 4, Duty Exemption Procedure)",
+    "sources": [
+      {
+        "source": "HBP_2023_Ch4_Duty_Exemption_Procedure.pdf",
+        "doc_title": "Handbook of Procedures 2023",
+        "part": "Chapter 4",
+        "page": 21
+      },
+      {
+        "source": "HBP_2023_Ch4_Duty_Exemption_Procedure.pdf",
+        "doc_title": "Handbook of Procedures 2023",
+        "part": "Chapter 4",
+        "page": 24
+      },
+      {
+        "source": "HBP_2023_Ch4_Duty_Exemption_Procedure.pdf",
+        "doc_title": "Handbook of Procedures 2023",
+        "part": "Chapter 4",
+        "page": 23
+      }
+    ],
+    "final_query": "What is the export obligation period under an Advance Authorisation?",
+    "search_final": {
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    "search_first": {
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    "answer_final": {
+      "grounding_pct": 100.0,
+      "fp_pct": 0.0,
+      "relevance": 1,
+      "rouge_1": 0.6601941747572816,
+      "rouge_2": 0.4901960784313726,
+      "rouge_l": 0.5242718446601942
+    },
+    "answer_first": {
+      "grounding_pct": 100.0,
+      "fp_pct": 0.0,
+      "relevance": 1,
+      "rouge_1": 0.6601941747572816,
+      "rouge_2": 0.4901960784313726,
+      "rouge_l": 0.5242718446601942
+    },
+    "relevance_reason": "The answer directly states the export obligation period under an Advance Authorisation as specified in the provided context, including the general period and exceptions for specific cases.",
+    "unsupported_claims": [],
+    "search_attempts": 1,
+    "answer_attempts": 1,
+    "passed_checks": true,
+    "refused": false,
+    "outcome": "answered",
+    "correct_behaviour": true,
+    "seconds": 7.5,
+    "trace": [
+      "[retrieve #1] query: \"What is the export obligation period under an Advance Authorisation?\" -> HBP_2023_Ch4_Duty_Exemption_Procedure p21, HBP_2023_Ch4_Duty_Exemption_Procedure p24, HBP_2023_Ch4_Duty_Exemption_Procedure p23",
+      "[search_eval] precision=0.33 | recall=1.00 | mrr=1.00 | ndcg=1.00 (thresholds: precision>=0.33, mrr>=0.5) -> PASS",
+      "[generate #1] normal prompt",
+      "[answer_eval] grounding_pct=100.00 | fp_pct=0.00 | relevance=1 | rouge_1=0.66 | rouge_2=0.49 | rouge_l=0.52 (thresholds: grounding>=80, fp<=10, relevance>=1) -> PASS",
+      "   judge: The answer directly states the export obligation period under an Advance Authorisation as specified in the provided context, including the general period and exceptions for specific cases.",
+      "[finalize] PASSED | search attempts=1, answer attempts=1"
+    ]
+  },
+  {
+    "id": "Q07",
+    "type": "document_list",
+    "answerable": true,
+    "question": "What documents does Customs ordinarily require for clearance of export goods?",
+    "answer": "For clearance of export goods, Customs ordinarily requires the following documents:\n\n- Shipping Bill\n- Other related documents verifying correctness of assessment\n\nThese documents are verified by Customs, and after examination of the goods, if warranted, a \"Let Export Order\" is given on the Shipping Bill (CBIC Customs Manual 2023, Para on page 31).",
+    "sources": [
+      {
+        "source": "Customs_Manual_2023.pdf",
+        "doc_title": "CBIC Customs Manual 2023",
+        "part": "Full document",
+        "page": 29
+      },
+      {
+        "source": "Customs_Manual_2023.pdf",
+        "doc_title": "CBIC Customs Manual 2023",
+        "part": "Full document",
+        "page": 31
+      },
+      {
+        "source": "Customs_Manual_2023.pdf",
+        "doc_title": "CBIC Customs Manual 2023",
+        "part": "Full document",
+        "page": 5
+      }
+    ],
+    "final_query": "export goods clearance documentation, Shipping Bill filing requirements, Customs examination protocols, export consignment inspection procedures, Customs officer verification checklist",
+    "search_final": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0
+    },
+    "search_first": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0
+    },
+    "answer_final": {
+      "grounding_pct": 100.0,
+      "fp_pct": 0.0,
+      "relevance": 1,
+      "rouge_1": 0.3728813559322034,
+      "rouge_2": 0.10344827586206898,
+      "rouge_l": 0.1864406779661017
+    },
+    "answer_first": {
+      "grounding_pct": 100.0,
+      "fp_pct": 0.0,
+      "relevance": 1,
+      "rouge_1": 0.3728813559322034,
+      "rouge_2": 0.10344827586206898,
+      "rouge_l": 0.1864406779661017
+    },
+    "relevance_reason": "The answer directly addresses the question by listing the documents required for clearance of export goods as per the provided context, specifically mentioning the Shipping Bill and other related documents, and explains the process involving these documents.",
+    "unsupported_claims": [],
+    "search_attempts": 3,
+    "answer_attempts": 1,
+    "passed_checks": true,
+    "refused": false,
+    "outcome": "answered",
+    "correct_behaviour": true,
+    "seconds": 8.8,
+    "trace": [
+      "[retrieve #1] query: \"What documents does Customs ordinarily require for clearance of export goods?\" -> Customs_Manual_2023 p29, Customs_Manual_2023 p31, Customs_Manual_2023 p5",
+      "[search_eval] precision=0.00 | recall=0.00 | mrr=0.00 | ndcg=0.00 (thresholds: precision>=0.33, mrr>=0.5) -> FAIL",
+      "[rewrite_query] retry 1/2: \"mandatory export clearance documents, Shipping Bill submission, Customs examination procedures, export consignment verification, Customs officer documentation requirements\"",
+      "[retrieve #2] query: \"mandatory export clearance documents, Shipping Bill submission, Customs examination procedures, export consignment verification, Customs officer documentation requirements\" -> Customs_Manual_2023 p169, Customs_Manual_2023 p169, Customs_Manual_2023 p31",
+      "[search_eval] precision=0.00 | recall=0.00 | mrr=0.00 | ndcg=0.00 (thresholds: precision>=0.33, mrr>=0.5) -> FAIL (kept earlier, better retrieval)",
+      "[rewrite_query] retry 2/2: \"export goods clearance documentation, Shipping Bill filing requirements, Customs examination protocols, export consignment inspection procedures, Customs officer verification checklist\"",
+      "[retrieve #3] query: \"export goods clearance documentation, Shipping Bill filing requirements, Customs examination protocols, export consignment inspection procedures, Customs officer verification checklist\" -> Customs_Manual_2023 p31, Customs_Manual_2023 p169, Customs_Manual_2023 p169",
+      "[search_eval] precision=0.00 | recall=0.00 | mrr=0.00 | ndcg=0.00 (thresholds: precision>=0.33, mrr>=0.5) -> FAIL (kept earlier, better retrieval)",
+      "[generate #1] normal prompt",
+      "[answer_eval] grounding_pct=100.00 | fp_pct=0.00 | relevance=1 | rouge_1=0.37 | rouge_2=0.10 | rouge_l=0.19 (thresholds: grounding>=80, fp<=10, relevance>=1) -> PASS",
+      "   judge: The answer directly addresses the question by listing the documents required for clearance of export goods as per the provided context, specifically mentioning the Shipping Bill and other related documents, and explains the process involving these documents.",
+      "[finalize] PASSED | search attempts=3, answer attempts=1"
+    ]
+  },
+  {
+    "id": "Q08",
+    "type": "procedure",
+    "answerable": true,
+    "question": "When is the Let Export Order given on a Shipping Bill?",
+    "answer": "The \"Let Export Order\" is given on the Shipping Bill after the Customs officials verify the correctness of the assessment and examine the goods meant for export, if warranted. Specifically, the Customs staff examines the goods on a percentage basis, and if no discrepancies, misdeclarations, prohibitions, or violations are found, the shipment is allowed and the \"Let Export Order\" is issued on the Shipping Bill (CBIC Customs Manual 2023, page 17).",
+    "sources": [
+      {
+        "source": "Customs_Manual_2023.pdf",
+        "doc_title": "CBIC Customs Manual 2023",
+        "part": "Full document",
+        "page": 31
+      },
+      {
+        "source": "Customs_Manual_2023.pdf",
+        "doc_title": "CBIC Customs Manual 2023",
+        "part": "Full document",
+        "page": 17
+      },
+      {
+        "source": "Customs_Manual_2023.pdf",
+        "doc_title": "CBIC Customs Manual 2023",
+        "part": "Full document",
+        "page": 173
+      }
+    ],
+    "final_query": "criteria and timing for issuance of Let Export Order during Shipping Bill processing, role of Customs Officer in examination of export goods, procedural steps for clearance of export cargo",
+    "search_final": {
+      "precision": 0.3333333333333333,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    "search_first": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0
+    },
+    "answer_final": {
+      "grounding_pct": 100.0,
+      "fp_pct": 0.0,
+      "relevance": 1,
+      "rouge_1": 0.5755395683453237,
+      "rouge_2": 0.291970802919708,
+      "rouge_l": 0.302158273381295
+    },
+    "answer_first": {
+      "grounding_pct": 100.0,
+      "fp_pct": 0.0,
+      "relevance": 1,
+      "rouge_1": 0.5755395683453237,
+      "rouge_2": 0.291970802919708,
+      "rouge_l": 0.302158273381295
+    },
+    "relevance_reason": "The answer directly explains when the Let Export Order is given on a Shipping Bill, citing the verification and examination process as described in the provided context.",
+    "unsupported_claims": [],
+    "search_attempts": 2,
+    "answer_attempts": 1,
+    "passed_checks": true,
+    "refused": false,
+    "outcome": "answered",
+    "correct_behaviour": true,
+    "seconds": 8.5,
+    "trace": [
+      "[retrieve #1] query: \"When is the Let Export Order given on a Shipping Bill?\" -> HBP_2023_Ch4_Duty_Exemption_Procedure p25, FTP_2023_Ch1 p3, Customs_Manual_2023 p153",
+      "[search_eval] precision=0.00 | recall=0.00 | mrr=0.00 | ndcg=0.00 (thresholds: precision>=0.33, mrr>=0.5) -> FAIL",
+      "[rewrite_query] retry 1/2: \"criteria and timing for issuance of Let Export Order during Shipping Bill processing, role of Customs Officer in examination of export goods, procedural steps for clearance of export cargo\"",
+      "[retrieve #2] query: \"criteria and timing for issuance of Let Export Order during Shipping Bill processing, role of Customs Officer in examination of export goods, procedural steps for clearance of export cargo\" -> Customs_Manual_2023 p31, Customs_Manual_2023 p17, Customs_Manual_2023 p173",
+      "[search_eval] precision=0.33 | recall=0.50 | mrr=1.00 | ndcg=1.00 (thresholds: precision>=0.33, mrr>=0.5) -> PASS",
+      "[generate #1] normal prompt",
+      "[answer_eval] grounding_pct=100.00 | fp_pct=0.00 | relevance=1 | rouge_1=0.58 | rouge_2=0.29 | rouge_l=0.30 (thresholds: grounding>=80, fp<=10, relevance>=1) -> PASS",
+      "   judge: The answer directly explains when the Let Export Order is given on a Shipping Bill, citing the verification and examination process as described in the provided context.",
+      "[finalize] PASSED | search attempts=2, answer attempts=1"
+    ]
+  },
+  {
+    "id": "Q09",
+    "type": "procedure",
+    "answerable": true,
+    "question": "Within what time must an exporter apply for fixation of a Brand Rate of drawback?",
+    "answer": "An exporter intending to claim Brand rate of Drawback has to file an application for fixation of the brand rate within 3 months from the date of Let Export Order (LEO). This period can be extended up to 12 months from LEO subject to conditions and payment of fee as provided in the Drawback Rules, 2017. The application must be made before the Principal Commissioner of Customs or Commissioner of Customs having jurisdiction over the place of export (Para 2.8, CBIC Customs Manual 2023, page 214).",
+    "sources": [
+      {
+        "source": "Customs_Manual_2023.pdf",
+        "doc_title": "CBIC Customs Manual 2023",
+        "part": "Full document",
+        "page": 214
+      },
+      {
+        "source": "Customs_Manual_2023.pdf",
+        "doc_title": "CBIC Customs Manual 2023",
+        "part": "Full document",
+        "page": 215
+      },
+      {
+        "source": "Customs_Manual_2023.pdf",
+        "doc_title": "CBIC Customs Manual 2023",
+        "part": "Full document",
+        "page": 215
+      }
+    ],
+    "final_query": "Within what time must an exporter apply for fixation of a Brand Rate of drawback?",
+    "search_final": {
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    "search_first": {
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    "answer_final": {
+      "grounding_pct": 100.0,
+      "fp_pct": 0.0,
+      "relevance": 1,
+      "rouge_1": 0.8352941176470587,
+      "rouge_2": 0.6428571428571429,
+      "rouge_l": 0.7058823529411764
+    },
+    "answer_first": {
+      "grounding_pct": 100.0,
+      "fp_pct": 0.0,
+      "relevance": 1,
+      "rouge_1": 0.8352941176470587,
+      "rouge_2": 0.6428571428571429,
+      "rouge_l": 0.7058823529411764
+    },
+    "relevance_reason": "The answer directly addresses the question by specifying the time frame within which an exporter must apply for fixation of a Brand Rate of drawback, including the possibility of extension and the authority to whom the application must be made, as stated in the provided context.",
+    "unsupported_claims": [],
+    "search_attempts": 1,
+    "answer_attempts": 1,
+    "passed_checks": true,
+    "refused": false,
+    "outcome": "answered",
+    "correct_behaviour": true,
+    "seconds": 7.1,
+    "trace": [
+      "[retrieve #1] query: \"Within what time must an exporter apply for fixation of a Brand Rate of drawback?\" -> Customs_Manual_2023 p214, Customs_Manual_2023 p215, Customs_Manual_2023 p215",
+      "[search_eval] precision=0.33 | recall=1.00 | mrr=1.00 | ndcg=1.00 (thresholds: precision>=0.33, mrr>=0.5) -> PASS",
+      "[generate #1] normal prompt",
+      "[answer_eval] grounding_pct=100.00 | fp_pct=0.00 | relevance=1 | rouge_1=0.84 | rouge_2=0.64 | rouge_l=0.71 (thresholds: grounding>=80, fp<=10, relevance>=1) -> PASS",
+      "   judge: The answer directly addresses the question by specifying the time frame within which an exporter must apply for fixation of a Brand Rate of drawback, including the possibility of extension and the authority to whom the application must be made, as stated in the provided context.",
+      "[finalize] PASSED | search attempts=1, answer attempts=1"
+    ]
+  },
+  {
+    "id": "Q10",
+    "type": "scheme_condition",
+    "answerable": true,
+    "question": "What is the RoDTEP scheme?",
+    "answer": "The RoDTEP (Remission of Duties and Taxes on Exported Products) scheme is notified for the remission of duties, taxes, and other levies at the Central, State, and local levels which are borne on the exported goods manufactured in India. It also includes the incidence of taxes suffered post manufacturing of the goods, i.e., in respect of the distribution of exported goods. The benefit is not available for those duties or taxes which are otherwise exempted, remitted, or credited. The benefit is given as a percentage of FOB or a fixed amount per unit of measurement as prescribed in Appendix 4R to the Notification (RoDTEP Scheme FAQ, page 2).\n\nThe scheme is implemented through end-to-end digitization of issuance of rebate amount in the form of a transferable duty credit/electronic scrip (e-scrip), maintained in an electronic ledger by the Central Board of Indirect Taxes & Customs (CBIC). The CBIC notifies the necessary rules and procedures regarding grant of RoDTEP claims, including application manner, time period, export realization, documentation, sampling, record keeping, and provisions for recovery of rebate amount where foreign exchange is not realized, suspension/withholding in case of frauds and misuse, and imposition of penalties (Para vii, Chapter 4, FTP 2023, page 15).",
+    "sources": [
+      {
+        "source": "FTP_2023_Ch4_Duty_Exemption_Advance_Authorisation.pdf",
+        "doc_title": "Foreign Trade Policy 2023",
+        "part": "Chapter 4",
+        "page": 15
+      },
+      {
+        "source": "RoDTEP_FAQ_PHDCCI.pdf",
+        "doc_title": "RoDTEP Scheme FAQ",
+        "part": "Full document",
+        "page": 2
+      },
+      {
+        "source": "RoDTEP_FAQ_PHDCCI.pdf",
+        "doc_title": "RoDTEP Scheme FAQ",
+        "part": "Full document",
+        "page": 4
+      }
+    ],
+    "final_query": "What is the RoDTEP scheme?",
+    "search_final": {
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "mrr": 0.5,
+      "ndcg": 0.6309297535714575
+    },
+    "search_first": {
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "mrr": 0.5,
+      "ndcg": 0.6309297535714575
+    },
+    "answer_final": {
+      "grounding_pct": 100.0,
+      "fp_pct": 0.0,
+      "relevance": 1,
+      "rouge_1": 0.49295774647887325,
+      "rouge_2": 0.3687943262411348,
+      "rouge_l": 0.45774647887323944
+    },
+    "answer_first": {
+      "grounding_pct": 100.0,
+      "fp_pct": 0.0,
+      "relevance": 1,
+      "rouge_1": 0.49295774647887325,
+      "rouge_2": 0.3687943262411348,
+      "rouge_l": 0.45774647887323944
+    },
+    "relevance_reason": "The answer directly explains what the RoDTEP scheme is, including its purpose, scope, benefits, and implementation mechanism, all of which are explicitly covered in the provided context documents.",
+    "unsupported_claims": [],
+    "search_attempts": 1,
+    "answer_attempts": 1,
+    "passed_checks": true,
+    "refused": false,
+    "outcome": "answered",
+    "correct_behaviour": true,
+    "seconds": 12.8,
+    "trace": [
+      "[retrieve #1] query: \"What is the RoDTEP scheme?\" -> FTP_2023_Ch4_Duty_Exemption_Advance_Authorisation p15, RoDTEP_FAQ_PHDCCI p2, RoDTEP_FAQ_PHDCCI p4",
+      "[search_eval] precision=0.33 | recall=1.00 | mrr=0.50 | ndcg=0.63 (thresholds: precision>=0.33, mrr>=0.5) -> PASS",
+      "[generate #1] normal prompt",
+      "[answer_eval] grounding_pct=100.00 | fp_pct=0.00 | relevance=1 | rouge_1=0.49 | rouge_2=0.37 | rouge_l=0.46 (thresholds: grounding>=80, fp<=10, relevance>=1) -> PASS",
+      "   judge: The answer directly explains what the RoDTEP scheme is, including its purpose, scope, benefits, and implementation mechanism, all of which are explicitly covered in the provided context documents.",
+      "[finalize] PASSED | search attempts=1, answer attempts=1"
+    ]
+  },
+  {
+    "id": "Q11",
+    "type": "scheme_condition",
+    "answerable": true,
+    "question": "Which exports are ineligible for RoDTEP benefits?",
+    "answer": "Exports ineligible for RoDTEP benefits include the following categories as per para 4.55 of the RoDTEP Scheme FAQ (Page 5):\n\n(i) Exports of imported goods as per para 2.46 of FTP, i.e., Import for Export  \n(ii) Exports through transhipments, meaning exports originating in a third country but transhipped through India  \n(iii) Export products subject to minimum export price or export duty  \n(iv) Products which are restricted for export under Schedule-2 of Export Policy in ITC (HS)  \n(v) Products which are prohibited for export under Schedule-2 of Export Policy in ITC (HS)  \n\nThis is stated in the RoDTEP Scheme FAQ (Page 5) and also referenced in Foreign Trade Policy 2023, Chapter 4 (Page 15).",
+    "sources": [
+      {
+        "source": "RoDTEP_FAQ_PHDCCI.pdf",
+        "doc_title": "RoDTEP Scheme FAQ",
+        "part": "Full document",
+        "page": 5
+      },
+      {
+        "source": "FTP_2023_Ch2_General_Provisions.pdf",
+        "doc_title": "Foreign Trade Policy 2023",
+        "part": "Chapter 2",
+        "page": 15
+      },
+      {
+        "source": "FTP_2023_Ch4_Duty_Exemption_Advance_Authorisation.pdf",
+        "doc_title": "Foreign Trade Policy 2023",
+        "part": "Chapter 4",
+        "page": 15
+      }
+    ],
+    "final_query": "Exports excluded from Remission of Duties and Taxes on Exported Products scheme, ineligible export goods classification, export duty remission restrictions, customs eligibility criteria for export incentives",
+    "search_final": {
+      "precision": 0.3333333333333333,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    "search_first": {
+      "precision": 0.3333333333333333,
+      "recall": 0.5,
+      "mrr": 0.3333333333333333,
+      "ndcg": 0.5
+    },
+    "answer_final": {
+      "grounding_pct": 100.0,
+      "fp_pct": 0.0,
+      "relevance": 1,
+      "rouge_1": 0.5213270142180095,
+      "rouge_2": 0.28708133971291866,
+      "rouge_l": 0.3791469194312796
+    },
+    "answer_first": {
+      "grounding_pct": 100.0,
+      "fp_pct": 0.0,
+      "relevance": 1,
+      "rouge_1": 0.5213270142180095,
+      "rouge_2": 0.28708133971291866,
+      "rouge_l": 0.3791469194312796
+    },
+    "relevance_reason": "The answer directly lists the exports ineligible for RoDTEP benefits as asked, citing specific categories and referencing the relevant documents and paragraphs from the context.",
+    "unsupported_claims": [],
+    "search_attempts": 2,
+    "answer_attempts": 1,
+    "passed_checks": true,
+    "refused": false,
+    "outcome": "answered",
+    "correct_behaviour": true,
+    "seconds": 10.3,
+    "trace": [
+      "[retrieve #1] query: \"Which exports are ineligible for RoDTEP benefits?\" -> RoDTEP_FAQ_PHDCCI p17, RoDTEP_FAQ_PHDCCI p3, RoDTEP_FAQ_PHDCCI p5",
+      "[search_eval] precision=0.33 | recall=0.50 | mrr=0.33 | ndcg=0.50 (thresholds: precision>=0.33, mrr>=0.5) -> FAIL",
+      "[rewrite_query] retry 1/2: \"Exports excluded from Remission of Duties and Taxes on Exported Products scheme, ineligible export goods classification, export duty remission restrictions, customs eligibility criteria for export incentives\"",
+      "[retrieve #2] query: \"Exports excluded from Remission of Duties and Taxes on Exported Products scheme, ineligible export goods classification, export duty remission restrictions, customs eligibility criteria for export incentives\" -> RoDTEP_FAQ_PHDCCI p5, FTP_2023_Ch2_General_Provisions p15, FTP_2023_Ch4_Duty_Exemption_Advance_Authorisation p15",
+      "[search_eval] precision=0.33 | recall=0.50 | mrr=1.00 | ndcg=1.00 (thresholds: precision>=0.33, mrr>=0.5) -> PASS",
+      "[generate #1] normal prompt",
+      "[answer_eval] grounding_pct=100.00 | fp_pct=0.00 | relevance=1 | rouge_1=0.52 | rouge_2=0.29 | rouge_l=0.38 (thresholds: grounding>=80, fp<=10, relevance>=1) -> PASS",
+      "   judge: The answer directly lists the exports ineligible for RoDTEP benefits as asked, citing specific categories and referencing the relevant documents and paragraphs from the context.",
+      "[finalize] PASSED | search attempts=2, answer attempts=1"
+    ]
+  },
+  {
+    "id": "Q12",
+    "type": "scheme_condition",
+    "answerable": true,
+    "question": "What is the validity for import and the export obligation period under a Diamond Imprest Authorisation?",
+    "answer": "The validity for import under a Diamond Imprest Authorisation (DIA) is 12 months from the date of issuance of the Authorisation. The period for fulfilment of the export obligation is 18 months from the date of issuance of the Authorisation (Para 4.97 i and ii, Handbook of Procedures 2023, Chapter 4, page 54).",
+    "sources": [
+      {
+        "source": "HBP_2023_Ch4_Duty_Exemption_Procedure.pdf",
+        "doc_title": "Handbook of Procedures 2023",
+        "part": "Chapter 4",
+        "page": 54
+      },
+      {
+        "source": "FTP_2023_Ch4_Duty_Exemption_Advance_Authorisation.pdf",
+        "doc_title": "Foreign Trade Policy 2023",
+        "part": "Chapter 4",
+        "page": 17
+      },
+      {
+        "source": "HBP_2023_Ch4_Duty_Exemption_Procedure.pdf",
+        "doc_title": "Handbook of Procedures 2023",
+        "part": "Chapter 4",
+        "page": 55
+      }
+    ],
+    "final_query": "What is the validity for import and the export obligation period under a Diamond Imprest Authorisation?",
+    "search_final": {
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    "search_first": {
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    "answer_final": {
+      "grounding_pct": 100.0,
+      "fp_pct": 0.0,
+      "relevance": 1,
+      "rouge_1": 0.6728971962616822,
+      "rouge_2": 0.45714285714285713,
+      "rouge_l": 0.4112149532710281
+    },
+    "answer_first": {
+      "grounding_pct": 100.0,
+      "fp_pct": 0.0,
+      "relevance": 1,
+      "rouge_1": 0.6728971962616822,
+      "rouge_2": 0.45714285714285713,
+      "rouge_l": 0.4112149532710281
+    },
+    "relevance_reason": "The answer directly states the validity for import and the export obligation period under Diamond Imprest Authorisation as specified in the provided context from the Handbook of Procedures 2023.",
+    "unsupported_claims": [],
+    "search_attempts": 1,
+    "answer_attempts": 1,
+    "passed_checks": true,
+    "refused": false,
+    "outcome": "answered",
+    "correct_behaviour": true,
+    "seconds": 5.1,
+    "trace": [
+      "[retrieve #1] query: \"What is the validity for import and the export obligation period under a Diamond Imprest Authorisation?\" -> HBP_2023_Ch4_Duty_Exemption_Procedure p54, FTP_2023_Ch4_Duty_Exemption_Advance_Authorisation p17, HBP_2023_Ch4_Duty_Exemption_Procedure p55",
+      "[search_eval] precision=0.33 | recall=1.00 | mrr=1.00 | ndcg=1.00 (thresholds: precision>=0.33, mrr>=0.5) -> PASS",
+      "[generate #1] normal prompt",
+      "[answer_eval] grounding_pct=100.00 | fp_pct=0.00 | relevance=1 | rouge_1=0.67 | rouge_2=0.46 | rouge_l=0.41 (thresholds: grounding>=80, fp<=10, relevance>=1) -> PASS",
+      "   judge: The answer directly states the validity for import and the export obligation period under Diamond Imprest Authorisation as specified in the provided context from the Handbook of Procedures 2023.",
+      "[finalize] PASSED | search attempts=1, answer attempts=1"
+    ]
+  },
+  {
+    "id": "Q13",
+    "type": "document_list",
+    "answerable": true,
+    "question": "What are the mandatory documents for export of goods from India?",
+    "answer": "The mandatory documents required for export of goods from India are (Para 2.06(a) of Foreign Trade Policy 2023, page 5):\n\n- Bill of Lading / Airway Bill / Lorry Receipt / Railway Receipt / Postal Receipt\n- Commercial Invoice cum Packing List*\n- Shipping Bill / Bill of Export / Postal Bill of Export\n\n[Note: *(i) As per CBIC Circulars issued under the Customs Act, 1962 (ii) Separate Commercial Invoice and Packing List would also be accepted.]\n\nReference: Para 2.06(a) of Foreign Trade Policy 2023, page 5.",
+    "sources": [
+      {
+        "source": "FTP_2023_Ch2_General_Provisions.pdf",
+        "doc_title": "Foreign Trade Policy 2023",
+        "part": "Chapter 2",
+        "page": 5
+      },
+      {
+        "source": "HBP_2023_Ch4_Duty_Exemption_Procedure.pdf",
+        "doc_title": "Handbook of Procedures 2023",
+        "part": "Chapter 4",
+        "page": 39
+      },
+      {
+        "source": "Customs_Manual_2023.pdf",
+        "doc_title": "CBIC Customs Manual 2023",
+        "part": "Full document",
+        "page": 183
+      }
+    ],
+    "final_query": "What are the mandatory documents for export of goods from India?",
+    "search_final": {
+      "precision": 0.3333333333333333,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    "search_first": {
+      "precision": 0.3333333333333333,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    "answer_final": {
+      "grounding_pct": 100.0,
+      "fp_pct": 0.0,
+      "relevance": 1,
+      "rouge_1": 0.6577181208053691,
+      "rouge_2": 0.5034013605442176,
+      "rouge_l": 0.48322147651006714
+    },
+    "answer_first": {
+      "grounding_pct": 100.0,
+      "fp_pct": 0.0,
+      "relevance": 1,
+      "rouge_1": 0.6577181208053691,
+      "rouge_2": 0.5034013605442176,
+      "rouge_l": 0.48322147651006714
+    },
+    "relevance_reason": "The answer directly lists the mandatory documents for export of goods from India as specified in the provided Foreign Trade Policy 2023 document, addressing the question precisely.",
+    "unsupported_claims": [],
+    "search_attempts": 1,
+    "answer_attempts": 1,
+    "passed_checks": true,
+    "refused": false,
+    "outcome": "answered",
+    "correct_behaviour": true,
+    "seconds": 6.7,
+    "trace": [
+      "[retrieve #1] query: \"What are the mandatory documents for export of goods from India?\" -> FTP_2023_Ch2_General_Provisions p5, HBP_2023_Ch4_Duty_Exemption_Procedure p39, Customs_Manual_2023 p183",
+      "[search_eval] precision=0.33 | recall=0.50 | mrr=1.00 | ndcg=1.00 (thresholds: precision>=0.33, mrr>=0.5) -> PASS",
+      "[generate #1] normal prompt",
+      "[answer_eval] grounding_pct=100.00 | fp_pct=0.00 | relevance=1 | rouge_1=0.66 | rouge_2=0.50 | rouge_l=0.48 (thresholds: grounding>=80, fp<=10, relevance>=1) -> PASS",
+      "   judge: The answer directly lists the mandatory documents for export of goods from India as specified in the provided Foreign Trade Policy 2023 document, addressing the question precisely.",
+      "[finalize] PASSED | search attempts=1, answer attempts=1"
+    ]
+  },
+  {
+    "id": "Q14",
+    "type": "out_of_scope",
+    "answerable": false,
+    "question": "What is the import duty on steel in the USA?",
+    "answer": "This is not covered in the provided trade policy documents.",
+    "sources": [],
+    "final_query": "Basic customs duty applicable on imported steel products, tariff classification under customs tariff schedule, assessment and valuation methods by customs officers, import duty calculation procedures",
+    "search_final": {
+      "precision": 0.0,
+      "recall": null,
+      "mrr": 0.0,
+      "ndcg": 0.0
+    },
+    "search_first": {
+      "precision": 0.0,
+      "recall": null,
+      "mrr": 0.0,
+      "ndcg": 0.0
+    },
+    "answer_final": {
+      "grounding_pct": 100.0,
+      "fp_pct": 0.0,
+      "relevance": 1,
+      "rouge_1": 1.0,
+      "rouge_2": 1.0,
+      "rouge_l": 1.0
+    },
+    "answer_first": {
+      "grounding_pct": 100.0,
+      "fp_pct": 0.0,
+      "relevance": 1,
+      "rouge_1": 1.0,
+      "rouge_2": 1.0,
+      "rouge_l": 1.0
+    },
+    "relevance_reason": "Correct refusal: The context discusses Indian import policies and procedures related to steel and other goods but does not mention the import duty on steel in the USA.",
+    "unsupported_claims": [],
+    "search_attempts": 3,
+    "answer_attempts": 1,
+    "passed_checks": true,
+    "refused": true,
+    "outcome": "correct refusal",
+    "correct_behaviour": true,
+    "seconds": 9.2,
+    "trace": [
+      "[retrieve #1] query: \"What is the import duty on steel in the USA?\" -> Customs_Manual_2023 p89, HBP_2023_Ch2_General_Provisions p16, Customs_Manual_2023 p193",
+      "[search_eval] precision=0.00 | mrr=0.00 | ndcg=0.00 (thresholds: precision>=0.33, mrr>=0.5) -> FAIL",
+      "[rewrite_query] retry 1/2: \"Customs tariff classification of steel imports, applicable basic customs duty rates, assessment by customs authorities, valuation procedures for imported goods\"",
+      "[retrieve #2] query: \"Customs tariff classification of steel imports, applicable basic customs duty rates, assessment by customs authorities, valuation procedures for imported goods\" -> Customs_Manual_2023 p53, Customs_Manual_2023 p57, Customs_Manual_2023 p57",
+      "[search_eval] precision=0.00 | mrr=0.00 | ndcg=0.00 (thresholds: precision>=0.33, mrr>=0.5) -> FAIL (kept earlier, better retrieval)",
+      "[rewrite_query] retry 2/2: \"Basic customs duty applicable on imported steel products, tariff classification under customs tariff schedule, assessment and valuation methods by customs officers, import duty calculation procedures\"",
+      "[retrieve #3] query: \"Basic customs duty applicable on imported steel products, tariff classification under customs tariff schedule, assessment and valuation methods by customs officers, import duty calculation procedures\" -> Customs_Manual_2023 p53, Customs_Manual_2023 p57, Customs_Manual_2023 p9",
+      "[search_eval] precision=0.00 | mrr=0.00 | ndcg=0.00 (thresholds: precision>=0.33, mrr>=0.5) -> FAIL (kept earlier, better retrieval)",
+      "[generate #1] normal prompt",
+      "[answer_eval] grounding_pct=100.00 | fp_pct=0.00 | relevance=1 | rouge_1=1.00 | rouge_2=1.00 | rouge_l=1.00 (thresholds: grounding>=80, fp<=10, relevance>=1) -> PASS",
+      "   judge: Correct refusal: The context discusses Indian import policies and procedures related to steel and other goods but does not mention the import duty on steel in the USA.",
+      "[finalize] PASSED | search attempts=3, answer attempts=1"
+    ]
+  },
+  {
+    "id": "Q15",
+    "type": "out_of_scope",
+    "answerable": false,
+    "question": "What is the current sea freight rate for a 20-foot container from Mumbai to Rotterdam?",
+    "answer": "This is not covered in the provided trade policy documents.",
+    "sources": [],
+    "final_query": "standard ocean freight charges for twenty-foot equivalent unit container export, shipping bill submission procedure, customs examination of export cargo, port handling and terminal operator fees",
+    "search_final": {
+      "precision": 0.0,
+      "recall": null,
+      "mrr": 0.0,
+      "ndcg": 0.0
+    },
+    "search_first": {
+      "precision": 0.0,
+      "recall": null,
+      "mrr": 0.0,
+      "ndcg": 0.0
+    },
+    "answer_final": {
+      "grounding_pct": 100.0,
+      "fp_pct": 0.0,
+      "relevance": 1,
+      "rouge_1": 1.0,
+      "rouge_2": 1.0,
+      "rouge_l": 1.0
+    },
+    "answer_first": {
+      "grounding_pct": 100.0,
+      "fp_pct": 0.0,
+      "relevance": 1,
+      "rouge_1": 1.0,
+      "rouge_2": 1.0,
+      "rouge_l": 1.0
+    },
+    "relevance_reason": "Correct refusal: The context does not provide any information about the current sea freight rate for a 20-foot container from Mumbai to Rotterdam.",
+    "unsupported_claims": [],
+    "search_attempts": 3,
+    "answer_attempts": 1,
+    "passed_checks": true,
+    "refused": true,
+    "outcome": "correct refusal",
+    "correct_behaviour": true,
+    "seconds": 9.1,
+    "trace": [
+      "[retrieve #1] query: \"What is the current sea freight rate for a 20-foot container from Mumbai to Rotterdam?\" -> Customs_Manual_2023 p49, HBP_2023_Ch2_General_Provisions p23, Customs_Manual_2023 p295",
+      "[search_eval] precision=0.00 | mrr=0.00 | ndcg=0.00 (thresholds: precision>=0.33, mrr>=0.5) -> FAIL",
+      "[rewrite_query] retry 1/2: \"freight charges for containerized cargo export, shipping bill filing process, customs freight station handling, port terminal operator tariffs\"",
+      "[retrieve #2] query: \"freight charges for containerized cargo export, shipping bill filing process, customs freight station handling, port terminal operator tariffs\" -> Customs_Manual_2023 p17, Customs_Manual_2023 p112, Customs_Manual_2023 p130",
+      "[search_eval] precision=0.00 | mrr=0.00 | ndcg=0.00 (thresholds: precision>=0.33, mrr>=0.5) -> FAIL (kept earlier, better retrieval)",
+      "[rewrite_query] retry 2/2: \"standard ocean freight charges for twenty-foot equivalent unit container export, shipping bill submission procedure, customs examination of export cargo, port handling and terminal operator fees\"",
+      "[retrieve #3] query: \"standard ocean freight charges for twenty-foot equivalent unit container export, shipping bill submission procedure, customs examination of export cargo, port handling and terminal operator fees\" -> Customs_Manual_2023 p113, Customs_Manual_2023 p17, Customs_Manual_2023 p114",
+      "[search_eval] precision=0.00 | mrr=0.00 | ndcg=0.00 (thresholds: precision>=0.33, mrr>=0.5) -> FAIL (kept earlier, better retrieval)",
+      "[generate #1] normal prompt",
+      "[answer_eval] grounding_pct=100.00 | fp_pct=0.00 | relevance=1 | rouge_1=1.00 | rouge_2=1.00 | rouge_l=1.00 (thresholds: grounding>=80, fp<=10, relevance>=1) -> PASS",
+      "   judge: Correct refusal: The context does not provide any information about the current sea freight rate for a 20-foot container from Mumbai to Rotterdam.",
+      "[finalize] PASSED | search attempts=3, answer attempts=1"
+    ]
+  }
+]

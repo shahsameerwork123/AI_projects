@@ -1,0 +1,207 @@
+[
+  {
+    "id": "Q01",
+    "question": "What documents are required to obtain an IEC?",
+    "type": "document_list",
+    "answerable": true,
+    "reference_answer": "Under Para 2.08 of the Handbook of Procedures 2023, the IEC application is made online and the applicant uploads scanned copies of: (i) a cancelled cheque bearing the entity's pre-printed name or a bank certificate in the prescribed format, and (ii) address proof of the applicant entity. Details are validated online against records of relevant Ministries, Departments and Banks.",
+    "relevant_sources": [
+      {
+        "source": "HBP_2023_Ch2_General_Provisions.pdf",
+        "page": 5
+      },
+      {
+        "source": "FTP_2023_Ch2_General_Provisions.pdf",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "id": "Q02",
+    "question": "How often must an IEC be updated and what happens if it is not updated?",
+    "type": "procedure",
+    "answerable": true,
+    "reference_answer": "Under Para 2.05 of FTP 2023, an IEC holder must update the IEC details electronically every year during the April-June period; if there are no changes, this must still be confirmed online. An IEC that is not updated within the prescribed period is de-activated, and it can be activated again on successful updation.",
+    "relevant_sources": [
+      {
+        "source": "FTP_2023_Ch2_General_Provisions.pdf",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "id": "Q03",
+    "question": "What is the export obligation under the EPCG scheme and in how many years must it be fulfilled?",
+    "type": "scheme_condition",
+    "answerable": true,
+    "reference_answer": "Under Para 5.01(b) of FTP 2023, import under the EPCG Scheme is subject to an Export Obligation equivalent to 6 times the duties, taxes and cess saved on the capital goods, to be fulfilled in 6 years from the date of issue of the Authorisation. It is also subject to an Average Export Obligation under Para 5.04(c).",
+    "relevant_sources": [
+      {
+        "source": "FTP_2023_Ch5_EPCG.pdf",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "Q04",
+    "question": "What does the EPCG scheme allow an exporter to import?",
+    "type": "scheme_condition",
+    "answerable": true,
+    "reference_answer": "Under Para 5.01(a) of FTP 2023, the EPCG Scheme allows import of capital goods (except those in the negative list in Appendix 5F) for pre-production, production and post-production at zero customs duty. Capital goods imported for physical exports are also exempt from IGST and Compensation Cess. Capital goods may alternatively be procured from indigenous sources under Para 5.07.",
+    "relevant_sources": [
+      {
+        "source": "FTP_2023_Ch5_EPCG.pdf",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "Q05",
+    "question": "What is the validity period for import under an Advance Authorisation?",
+    "type": "scheme_condition",
+    "answerable": true,
+    "reference_answer": "Under Para 4.39(a) of the Handbook of Procedures 2023, the validity period for import under an Advance Authorisation is 12 months from the date of issue of the Authorisation. For supplies under Chapter 7 of FTP, validity is co-terminus with the contracted project duration or 12 months from issue, whichever is later.",
+    "relevant_sources": [
+      {
+        "source": "HBP_2023_Ch4_Duty_Exemption_Procedure.pdf",
+        "page": 21
+      },
+      {
+        "source": "FTP_2023_Ch4_Duty_Exemption_Advance_Authorisation.pdf",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "Q06",
+    "question": "What is the export obligation period under an Advance Authorisation?",
+    "type": "scheme_condition",
+    "answerable": true,
+    "reference_answer": "Under Para 4.40(a) of the Handbook of Procedures 2023, the period for fulfilment of export obligation under an Advance Authorisation is 18 months from the date of issue of the Authorisation. For supplies to projects under Chapter 7 of FTP or projects abroad it is co-terminus with the contracted project duration or 18 months, whichever is more; for defence, military store, aerospace and nuclear energy items it is 24 months.",
+    "relevant_sources": [
+      {
+        "source": "HBP_2023_Ch4_Duty_Exemption_Procedure.pdf",
+        "page": 21
+      }
+    ]
+  },
+  {
+    "id": "Q07",
+    "question": "What documents does Customs ordinarily require for clearance of export goods?",
+    "type": "document_list",
+    "answerable": true,
+    "reference_answer": "According to the CBIC Customs Manual 2023 (Circular No 1/2015-Cus), the documents ordinarily required by Customs are reduced to only three: the Shipping Bill (or Bill of Entry for imports), a commercial invoice cum packing list, and the Bill of Lading or Air Waybill. A separate packing list is not insisted upon if the commercial invoice cum packing list contains all the required data.",
+    "relevant_sources": [
+      {
+        "source": "Customs_Manual_2023.pdf",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "id": "Q08",
+    "question": "When is the Let Export Order given on a Shipping Bill?",
+    "type": "procedure",
+    "answerable": true,
+    "reference_answer": "According to the CBIC Customs Manual 2023, the exporter files the Shipping Bill and related documents; these are verified for correctness of assessment, the goods are examined if warranted, and then the Let Export Order is given on the Shipping Bill. Under the Risk Management System, a Shipping Bill may also get the Let Export Order directly after payment of export duty (if any) without verification or examination.",
+    "relevant_sources": [
+      {
+        "source": "Customs_Manual_2023.pdf",
+        "page": 31
+      },
+      {
+        "source": "Customs_Manual_2023.pdf",
+        "page": 41
+      }
+    ]
+  },
+  {
+    "id": "Q09",
+    "question": "Within what time must an exporter apply for fixation of a Brand Rate of drawback?",
+    "type": "procedure",
+    "answerable": true,
+    "reference_answer": "According to the CBIC Customs Manual 2023 (Para 2.8 of the drawback chapter), an exporter claiming a Brand Rate of drawback must apply for fixation of the brand rate within 3 months from the date of the Let Export Order. This can be extended up to 12 months from the LEO subject to conditions and payment of fee under the Drawback Rules, 2017. The application is made to the Principal Commissioner or Commissioner of Customs having jurisdiction over the place of export.",
+    "relevant_sources": [
+      {
+        "source": "Customs_Manual_2023.pdf",
+        "page": 214
+      }
+    ]
+  },
+  {
+    "id": "Q10",
+    "question": "What is the RoDTEP scheme?",
+    "type": "scheme_condition",
+    "answerable": true,
+    "reference_answer": "RoDTEP (Remission of Duties and Taxes on Exported Products) is a scheme for remission of duties, taxes and other levies at the Central, State and local level that are borne on exported goods manufactured in India, including taxes suffered after manufacture in distribution of the goods. It does not cover duties or taxes that are otherwise exempted, remitted or credited. The benefit is given as a percentage of FOB value or a fixed amount per unit as prescribed.",
+    "relevant_sources": [
+      {
+        "source": "RoDTEP_FAQ_PHDCCI.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "Q11",
+    "question": "Which exports are ineligible for RoDTEP benefits?",
+    "type": "scheme_condition",
+    "answerable": true,
+    "reference_answer": "Under para 4.55 (as listed in the RoDTEP FAQ), ineligible categories include: exports of imported goods (Import for Export, para 2.46), exports through transhipment, products subject to minimum export price or export duty, products restricted or prohibited for export under Schedule 2 of ITC(HS), deemed exports, supplies by DTA units to SEZ/FTWZ, products made in EHTP and BTP, products made in a warehouse under section 65 of the Customs Act (MOOWR), and products exported in discharge of export obligation against Advance Authorisation, DFIA or Special Advance Authorisation, among others.",
+    "relevant_sources": [
+      {
+        "source": "RoDTEP_FAQ_PHDCCI.pdf",
+        "page": 5
+      },
+      {
+        "source": "RoDTEP_FAQ_PHDCCI.pdf",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": "Q12",
+    "question": "What is the validity for import and the export obligation period under a Diamond Imprest Authorisation?",
+    "type": "scheme_condition",
+    "answerable": true,
+    "reference_answer": "Under Para 4.97 of the Handbook of Procedures 2023, a Diamond Imprest Authorisation (DIA) is valid for import for 12 months from the date of issue, and the export obligation must be fulfilled within 18 months from the date of issue. Only one DIA is allowed per IEC in a financial year.",
+    "relevant_sources": [
+      {
+        "source": "HBP_2023_Ch4_Duty_Exemption_Procedure.pdf",
+        "page": 54
+      }
+    ]
+  },
+  {
+    "id": "Q13",
+    "question": "What are the mandatory documents for export of goods from India?",
+    "type": "document_list",
+    "answerable": true,
+    "reference_answer": "Under Para 2.06(a) of FTP 2023, the mandatory documents for export of goods from India are: (1) Bill of Lading / Airway Bill / Lorry Receipt / Railway Receipt / Postal Receipt, (2) Commercial Invoice cum Packing List (as per CBIC circulars), and (3) Shipping Bill / Bill of Export / Postal Bill of Export. Goods subject to restrictions or product-specific compliances may need additional documents from the regulatory authority.",
+    "relevant_sources": [
+      {
+        "source": "FTP_2023_Ch2_General_Provisions.pdf",
+        "page": 5
+      },
+      {
+        "source": "Customs_Manual_2023.pdf",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "id": "Q14",
+    "question": "What is the import duty on steel in the USA?",
+    "type": "out_of_scope",
+    "answerable": false,
+    "reference_answer": "This is not covered in the provided trade policy documents.",
+    "relevant_sources": []
+  },
+  {
+    "id": "Q15",
+    "question": "What is the current sea freight rate for a 20-foot container from Mumbai to Rotterdam?",
+    "type": "out_of_scope",
+    "answerable": false,
+    "reference_answer": "This is not covered in the provided trade policy documents.",
+    "relevant_sources": []
+  }
+]
