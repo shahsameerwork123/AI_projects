@@ -1,0 +1,342 @@
+[
+  {
+    "model": "all-MiniLM-L6-v2",
+    "strategy": "semantic",
+    "chunks": 2191,
+    "index_build_seconds": 159.7,
+    "average": {
+      "mrr": 0.717948717948718,
+      "precision": 0.3589743589743589,
+      "recall": 0.6923076923076923,
+      "ndcg": 0.7307692307692307
+    },
+    "per_question": [
+      {
+        "precision": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "id": "Q01",
+        "retrieved": [
+          "FTP_2023_Ch2_General_Provisions.pdf p5",
+          "HBP_2023_Ch2_General_Provisions.pdf p5",
+          "FTP_2023_Ch2_General_Provisions.pdf p5"
+        ]
+      },
+      {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "id": "Q02",
+        "retrieved": [
+          "FTP_2023_Ch2_General_Provisions.pdf p5",
+          "HBP_2023_Ch2_General_Provisions.pdf p6",
+          "HBP_2023_Ch2_General_Provisions.pdf p5"
+        ]
+      },
+      {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "id": "Q03",
+        "retrieved": [
+          "FTP_2023_Ch5_EPCG.pdf p3",
+          "HBP_2023_Ch5_EPCG_Procedure.pdf p13",
+          "HBP_2023_Ch5_EPCG_Procedure.pdf p7"
+        ]
+      },
+      {
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "id": "Q04",
+        "retrieved": [
+          "FTP_2023_Ch5_EPCG.pdf p3",
+          "FTP_2023_Ch5_EPCG.pdf p3",
+          "FTP_2023_Ch5_EPCG.pdf p1"
+        ]
+      },
+      {
+        "precision": 0.3333333333333333,
+        "recall": 0.5,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "id": "Q05",
+        "retrieved": [
+          "HBP_2023_Ch4_Duty_Exemption_Procedure.pdf p21",
+          "HBP_2023_Ch4_Duty_Exemption_Procedure.pdf p24",
+          "HBP_2023_Ch2_General_Provisions.pdf p8"
+        ]
+      },
+      {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "id": "Q06",
+        "retrieved": [
+          "HBP_2023_Ch4_Duty_Exemption_Procedure.pdf p21",
+          "HBP_2023_Ch4_Duty_Exemption_Procedure.pdf p24",
+          "HBP_2023_Ch5_EPCG_Procedure.pdf p9"
+        ]
+      },
+      {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "id": "Q07",
+        "retrieved": [
+          "Customs_Manual_2023.pdf p29",
+          "Customs_Manual_2023.pdf p31",
+          "Customs_Manual_2023.pdf p31"
+        ]
+      },
+      {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "id": "Q08",
+        "retrieved": [
+          "HBP_2023_Ch4_Duty_Exemption_Procedure.pdf p44",
+          "Customs_Manual_2023.pdf p47",
+          "Customs_Manual_2023.pdf p179"
+        ]
+      },
+      {
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "id": "Q09",
+        "retrieved": [
+          "Customs_Manual_2023.pdf p214",
+          "Customs_Manual_2023.pdf p214",
+          "Customs_Manual_2023.pdf p215"
+        ]
+      },
+      {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "id": "Q10",
+        "retrieved": [
+          "RoDTEP_FAQ_PHDCCI.pdf p2",
+          "RoDTEP_FAQ_PHDCCI.pdf p4",
+          "RoDTEP_FAQ_PHDCCI.pdf p1"
+        ]
+      },
+      {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "id": "Q11",
+        "retrieved": [
+          "RoDTEP_FAQ_PHDCCI.pdf p3",
+          "RoDTEP_FAQ_PHDCCI.pdf p4",
+          "RoDTEP_FAQ_PHDCCI.pdf p16"
+        ]
+      },
+      {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.5,
+        "id": "Q12",
+        "retrieved": [
+          "HBP_2023_Ch4_Duty_Exemption_Procedure.pdf p55",
+          "FTP_2023_Ch4_Duty_Exemption_Advance_Authorisation.pdf p17",
+          "HBP_2023_Ch4_Duty_Exemption_Procedure.pdf p54"
+        ]
+      },
+      {
+        "precision": 0.3333333333333333,
+        "recall": 0.5,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "id": "Q13",
+        "retrieved": [
+          "FTP_2023_Ch2_General_Provisions.pdf p5",
+          "Customs_Manual_2023.pdf p77",
+          "HBP_2023_Ch4_Duty_Exemption_Procedure.pdf p39"
+        ]
+      }
+    ]
+  },
+  {
+    "model": "BAAI/bge-small-en-v1.5",
+    "strategy": "semantic",
+    "chunks": 2191,
+    "index_build_seconds": 294.6,
+    "average": {
+      "mrr": 0.6538461538461539,
+      "precision": 0.3076923076923077,
+      "recall": 0.6538461538461539,
+      "ndcg": 0.6840607123626441
+    },
+    "per_question": [
+      {
+        "precision": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "id": "Q01",
+        "retrieved": [
+          "HBP_2023_Ch2_General_Provisions.pdf p5",
+          "HBP_2023_Ch2_General_Provisions.pdf p5",
+          "FTP_2023_Ch2_General_Provisions.pdf p5"
+        ]
+      },
+      {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "id": "Q02",
+        "retrieved": [
+          "FTP_2023_Ch2_General_Provisions.pdf p5",
+          "HBP_2023_Ch2_General_Provisions.pdf p6",
+          "HBP_2023_Ch2_General_Provisions.pdf p5"
+        ]
+      },
+      {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "id": "Q03",
+        "retrieved": [
+          "HBP_2023_Ch5_EPCG_Procedure.pdf p1",
+          "FTP_2023_Ch5_EPCG.pdf p3",
+          "FTP_2023_Ch5_EPCG.pdf p4"
+        ]
+      },
+      {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "id": "Q04",
+        "retrieved": [
+          "HBP_2023_Ch5_EPCG_Procedure.pdf p1",
+          "FTP_2023_Ch5_EPCG.pdf p1",
+          "FTP_2023_Ch5_EPCG.pdf p4"
+        ]
+      },
+      {
+        "precision": 0.3333333333333333,
+        "recall": 0.5,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "id": "Q05",
+        "retrieved": [
+          "HBP_2023_Ch4_Duty_Exemption_Procedure.pdf p21",
+          "HBP_2023_Ch2_General_Provisions.pdf p7",
+          "HBP_2023_Ch2_General_Provisions.pdf p8"
+        ]
+      },
+      {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "id": "Q06",
+        "retrieved": [
+          "HBP_2023_Ch4_Duty_Exemption_Procedure.pdf p21",
+          "HBP_2023_Ch4_Duty_Exemption_Procedure.pdf p24",
+          "HBP_2023_Ch4_Duty_Exemption_Procedure.pdf p23"
+        ]
+      },
+      {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "id": "Q07",
+        "retrieved": [
+          "Customs_Manual_2023.pdf p29",
+          "Customs_Manual_2023.pdf p5",
+          "Customs_Manual_2023.pdf p31"
+        ]
+      },
+      {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "id": "Q08",
+        "retrieved": [
+          "HBP_2023_Ch4_Duty_Exemption_Procedure.pdf p25",
+          "Customs_Manual_2023.pdf p177",
+          "Customs_Manual_2023.pdf p179"
+        ]
+      },
+      {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "id": "Q09",
+        "retrieved": [
+          "Customs_Manual_2023.pdf p214",
+          "Customs_Manual_2023.pdf p215",
+          "Customs_Manual_2023.pdf p215"
+        ]
+      },
+      {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "id": "Q10",
+        "retrieved": [
+          "FTP_2023_Ch4_Duty_Exemption_Advance_Authorisation.pdf p15",
+          "RoDTEP_FAQ_PHDCCI.pdf p2",
+          "RoDTEP_FAQ_PHDCCI.pdf p4"
+        ]
+      },
+      {
+        "precision": 0.3333333333333333,
+        "recall": 0.5,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "id": "Q11",
+        "retrieved": [
+          "RoDTEP_FAQ_PHDCCI.pdf p3",
+          "RoDTEP_FAQ_PHDCCI.pdf p5",
+          "RoDTEP_FAQ_PHDCCI.pdf p17"
+        ]
+      },
+      {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "id": "Q12",
+        "retrieved": [
+          "HBP_2023_Ch4_Duty_Exemption_Procedure.pdf p54",
+          "FTP_2023_Ch4_Duty_Exemption_Advance_Authorisation.pdf p17",
+          "FTP_2023_Ch4_Duty_Exemption_Advance_Authorisation.pdf p17"
+        ]
+      },
+      {
+        "precision": 0.3333333333333333,
+        "recall": 0.5,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "id": "Q13",
+        "retrieved": [
+          "FTP_2023_Ch2_General_Provisions.pdf p5",
+          "HBP_2023_Ch4_Duty_Exemption_Procedure.pdf p39",
+          "HBP_2023_Ch4_Duty_Exemption_Procedure.pdf p39"
+        ]
+      }
+    ]
+  }
+]
